@@ -1,0 +1,53 @@
+{
+  "final_parameters": {
+    "n_estimators": 80,
+    "max_depth": 6,
+    "min_samples_split": 120,
+    "min_samples_leaf": 40,
+    "max_features": "log2",
+    "class_weight": null
+  },
+  "cv_mean_accuracy": 0.9973154647045103,
+  "cv_scores": [
+    0.9976886702432197,
+    0.9973069827604487,
+    0.9969889098581395,
+    0.9974130070612184,
+    0.997179753599525
+  ],
+  "holdout_accuracy": 0.9974978265018343,
+  "holdout_auc": 0.9999749310065487,
+  "top_features": [
+    "NoOfCSS",
+    "NoOfJS",
+    "HasCopyrightInfo",
+    "HasDescription",
+    "HasSocialNet",
+    "LargestLineLength",
+    "NoOfOtherSpecialCharsInURL",
+    "DomainTitleMatchScore",
+    "IsHTTPS",
+    "NoOfDegitsInURL",
+    "NoOfEmptyRef",
+    "NoOfLettersInURL",
+    "URLLength",
+    "DegitRatioInURL",
+    "LetterRatioInURL",
+    "NoOfSubDomain",
+    "IsResponsive",
+    "HasFavicon",
+    "DomainLength",
+    "CharContinuationRate",
+    "URLCharProb",
+    "NoOfQMarkInURL",
+    "NoOfiFrame",
+    "HasTitle",
+    "TLDLegitimateProb",
+    "HasHiddenFields",
+    "Pay",
+    "Bank",
+    "TLDLength",
+    "HasExternalFormSubmit"
+  ],
+  "softening_enabled": true
+}

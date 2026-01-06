@@ -1,0 +1,101 @@
+{
+  "dataset": "PhiUSIIL_Phishing_URL_Dataset.csv",
+  "n_samples": 235795,
+  "n_features": 29,
+  "selected_features": [
+    "URLLength",
+    "DomainLength",
+    "NoOfSubDomain",
+    "CharContinuationRate",
+    "NoOfLettersInURL",
+    "LetterRatioInURL",
+    "NoOfDegitsInURL",
+    "DegitRatioInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpacialCharRatioInURL",
+    "HasObfuscation",
+    "ObfuscationRatio",
+    "IsDomainIP",
+    "TLDLegitimateProb",
+    "TLDLength",
+    "URLSimilarityIndex",
+    "URLCharProb",
+    "DomainTitleMatchScore",
+    "URLTitleMatchScore",
+    "IsHTTPS",
+    "NoOfURLRedirect",
+    "NoOfPopup",
+    "NoOfiFrame",
+    "HasExternalFormSubmit",
+    "HasHiddenFields",
+    "HasPasswordField"
+  ],
+  "target_column": "label",
+  "class_distribution": {
+    "1": 134850,
+    "0": 100945
+  },
+  "final_hyperparameters": {
+    "n_estimators": 80,
+    "max_depth": 6,
+    "min_samples_split": 120,
+    "min_samples_leaf": 40,
+    "max_features": "log2",
+    "class_weight": null
+  },
+  "cv_mean_accuracy": 0.9998473250068916,
+  "cv_std": 5.594226322980163e-05,
+  "cv_scores": [
+    0.9998727708390763,
+    0.9998303611187684,
+    0.9998303611187684,
+    0.9999363854195381,
+    0.9997667465383065
+  ],
+  "holdout_accuracy": 0.9997243368179987,
+  "holdout_auc": 0.9999579630629227,
+  "target_window": [
+    0.97,
+    0.99
+  ],
+  "confusion_matrix": [
+    [
+      20176,
+      13
+    ],
+    [
+      0,
+      26970
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.9993560849967804,
+      "f1-score": 0.9996779388083736,
+      "support": 20189.0
+    },
+    "1": {
+      "precision": 0.999518215172516,
+      "recall": 1.0,
+      "f1-score": 0.9997590495431209,
+      "support": 26970.0
+    },
+    "accuracy": 0.9997243368179987,
+    "macro avg": {
+      "precision": 0.999759107586258,
+      "recall": 0.9996780424983902,
+      "f1-score": 0.9997184941757473,
+      "support": 47159.0
+    },
+    "weighted avg": {
+      "precision": 0.9997244696283372,
+      "recall": 0.9997243368179987,
+      "f1-score": 0.9997243256383771,
+      "support": 47159.0
+    }
+  }
+}
